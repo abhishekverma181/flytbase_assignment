@@ -1,0 +1,77 @@
+[
+  {
+    "rule": "R1_night_loitering",
+    "severity": "warning",
+    "time": "00:01",
+    "location": "main gate",
+    "message": "Person/subject loitering at main gate during night hours (00:01-00:06): unidentified, standing still.",
+    "frame_ids": [
+      1,
+      2
+    ],
+    "alert_id": 1
+  },
+  {
+    "rule": "R3_unknown_vehicle_idling",
+    "severity": "warning",
+    "time": "14:30",
+    "location": "main gate",
+    "message": "Unfamiliar vehicle (white Toyota Camry) idling at main gate (14:30-14:38) with no record of it as a resident vehicle.",
+    "frame_ids": [
+      13,
+      14
+    ],
+    "alert_id": 2
+  },
+  {
+    "rule": "R4_repeated_entry",
+    "severity": "info",
+    "time": "18:00",
+    "location": "garage",
+    "message": "Vehicle (blue Ford F150) observed 4 times today (09:00, 12:00, 17:00, 18:00) \u2014 consistent with a known/recurring resident vehicle.",
+    "frame_ids": [
+      9,
+      12,
+      16,
+      17
+    ],
+    "alert_id": 3
+  },
+  {
+    "rule": "R1_night_loitering",
+    "severity": "warning",
+    "time": "22:40",
+    "location": "side fence",
+    "message": "Person/subject loitering at side fence during night hours (22:40-22:45): unidentified, peering over fence.",
+    "frame_ids": [
+      19,
+      20
+    ],
+    "alert_id": 4
+  },
+  {
+    "rule": "R2_repeated_loitering",
+    "severity": "critical",
+    "time": "22:40",
+    "location": "main gate, side fence",
+    "message": "3 separate loitering episodes detected today at [main gate, side fence] (at 00:01, 14:30, 22:40) \u2014 pattern suggests reconnaissance rather than a one-off passerby.",
+    "frame_ids": [
+      1,
+      2,
+      13,
+      14,
+      19,
+      20
+    ],
+    "alert_id": 5
+  },
+  {
+    "rule": "R5_low_battery",
+    "severity": "critical",
+    "time": "23:10",
+    "location": "dock",
+    "message": "Drone battery at 12% near dock at 23:10 \u2014 return-to-dock required (operational safety alert, not a security event).",
+    "frame_ids": [],
+    "alert_id": 6
+  }
+]

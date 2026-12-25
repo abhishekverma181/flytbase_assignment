@@ -1,0 +1,289 @@
+[
+  {
+    "frame_id": 1,
+    "time": "00:01",
+    "minute": 1,
+    "location": "main gate",
+    "description": "A person is standing near the main gate, not moving toward the door.",
+    "objects": [
+      {
+        "type": "person",
+        "attrs": "unidentified, standing still"
+      }
+    ],
+    "event_type": "loitering"
+  },
+  {
+    "frame_id": 2,
+    "time": "00:06",
+    "minute": 6,
+    "location": "main gate",
+    "description": "The same person is still lingering near the main gate.",
+    "objects": [
+      {
+        "type": "person",
+        "attrs": "unidentified, standing still"
+      }
+    ],
+    "event_type": "loitering"
+  },
+  {
+    "frame_id": 3,
+    "time": "00:12",
+    "minute": 12,
+    "location": "main gate",
+    "description": "The person has left the main gate area.",
+    "objects": [
+      {
+        "type": "person",
+        "attrs": "unidentified, walking away"
+      }
+    ],
+    "event_type": "exit"
+  },
+  {
+    "frame_id": 4,
+    "time": "01:30",
+    "minute": 90,
+    "location": "backyard",
+    "description": "Empty backyard, no activity.",
+    "objects": [],
+    "event_type": "routine"
+  },
+  {
+    "frame_id": 5,
+    "time": "02:30",
+    "minute": 150,
+    "location": "driveway",
+    "description": "Empty driveway, no activity.",
+    "objects": [],
+    "event_type": "routine"
+  },
+  {
+    "frame_id": 6,
+    "time": "07:45",
+    "minute": 465,
+    "location": "main gate",
+    "description": "A red delivery van pulls up to the main gate.",
+    "objects": [
+      {
+        "type": "vehicle",
+        "attrs": "red delivery van"
+      }
+    ],
+    "event_type": "entry"
+  },
+  {
+    "frame_id": 7,
+    "time": "07:48",
+    "minute": 468,
+    "location": "front porch",
+    "description": "A delivery person in uniform drops a package at the front porch.",
+    "objects": [
+      {
+        "type": "person",
+        "attrs": "delivery uniform"
+      },
+      {
+        "type": "package",
+        "attrs": "small box"
+      }
+    ],
+    "event_type": "routine"
+  },
+  {
+    "frame_id": 8,
+    "time": "07:52",
+    "minute": 472,
+    "location": "main gate",
+    "description": "The red delivery van drives away from the main gate.",
+    "objects": [
+      {
+        "type": "vehicle",
+        "attrs": "red delivery van"
+      }
+    ],
+    "event_type": "exit"
+  },
+  {
+    "frame_id": 9,
+    "time": "09:00",
+    "minute": 540,
+    "location": "garage",
+    "description": "A blue Ford F150 pulls into the garage.",
+    "objects": [
+      {
+        "type": "vehicle",
+        "attrs": "blue Ford F150"
+      }
+    ],
+    "event_type": "entry"
+  },
+  {
+    "frame_id": 10,
+    "time": "10:20",
+    "minute": 620,
+    "location": "side fence",
+    "description": "Empty side fence area, no activity.",
+    "objects": [],
+    "event_type": "routine"
+  },
+  {
+    "frame_id": 11,
+    "time": "11:40",
+    "minute": 700,
+    "location": "backyard",
+    "description": "A cat walks across the backyard.",
+    "objects": [
+      {
+        "type": "animal",
+        "attrs": "cat"
+      }
+    ],
+    "event_type": "routine"
+  },
+  {
+    "frame_id": 12,
+    "time": "12:00",
+    "minute": 720,
+    "location": "garage",
+    "description": "The blue Ford F150 is parked at the garage.",
+    "objects": [
+      {
+        "type": "vehicle",
+        "attrs": "blue Ford F150"
+      }
+    ],
+    "event_type": "routine"
+  },
+  {
+    "frame_id": 13,
+    "time": "14:30",
+    "minute": 870,
+    "location": "main gate",
+    "description": "An unfamiliar white Toyota Camry is idling outside the main gate for several minutes.",
+    "objects": [
+      {
+        "type": "vehicle",
+        "attrs": "white Toyota Camry"
+      }
+    ],
+    "event_type": "loitering"
+  },
+  {
+    "frame_id": 14,
+    "time": "14:38",
+    "minute": 878,
+    "location": "main gate",
+    "description": "The white Toyota Camry is still idling outside the main gate.",
+    "objects": [
+      {
+        "type": "vehicle",
+        "attrs": "white Toyota Camry"
+      }
+    ],
+    "event_type": "loitering"
+  },
+  {
+    "frame_id": 15,
+    "time": "14:44",
+    "minute": 884,
+    "location": "main gate",
+    "description": "The white Toyota Camry has driven off.",
+    "objects": [
+      {
+        "type": "vehicle",
+        "attrs": "white Toyota Camry"
+      }
+    ],
+    "event_type": "exit"
+  },
+  {
+    "frame_id": 16,
+    "time": "17:00",
+    "minute": 1020,
+    "location": "garage",
+    "description": "The blue Ford F150 exits the garage.",
+    "objects": [
+      {
+        "type": "vehicle",
+        "attrs": "blue Ford F150"
+      }
+    ],
+    "event_type": "exit"
+  },
+  {
+    "frame_id": 17,
+    "time": "18:00",
+    "minute": 1080,
+    "location": "garage",
+    "description": "The blue Ford F150 re-enters the garage.",
+    "objects": [
+      {
+        "type": "vehicle",
+        "attrs": "blue Ford F150"
+      }
+    ],
+    "event_type": "entry"
+  },
+  {
+    "frame_id": 18,
+    "time": "20:15",
+    "minute": 1215,
+    "location": "driveway",
+    "description": "A black Honda CR-V stops in the driveway and a person gets out.",
+    "objects": [
+      {
+        "type": "vehicle",
+        "attrs": "black Honda CR-V"
+      },
+      {
+        "type": "person",
+        "attrs": "resident, entering house"
+      }
+    ],
+    "event_type": "entry"
+  },
+  {
+    "frame_id": 19,
+    "time": "22:40",
+    "minute": 1360,
+    "location": "side fence",
+    "description": "A person is lingering near the side fence, looking into the backyard.",
+    "objects": [
+      {
+        "type": "person",
+        "attrs": "unidentified, peering over fence"
+      }
+    ],
+    "event_type": "loitering"
+  },
+  {
+    "frame_id": 20,
+    "time": "22:45",
+    "minute": 1365,
+    "location": "side fence",
+    "description": "The person is still near the side fence.",
+    "objects": [
+      {
+        "type": "person",
+        "attrs": "unidentified, peering over fence"
+      }
+    ],
+    "event_type": "loitering"
+  },
+  {
+    "frame_id": 21,
+    "time": "22:52",
+    "minute": 1372,
+    "location": "side fence",
+    "description": "The person has moved away from the side fence, out of frame.",
+    "objects": [
+      {
+        "type": "person",
+        "attrs": "unidentified, walking away"
+      }
+    ],
+    "event_type": "exit"
+  }
+]
